@@ -1,0 +1,1 @@
+const c=6;function d(){let e=6,r=!1;return{update(u){var a,o;if(r||(e-=u,e>0))return;r=!0;const t=window.__home,n=(a=t==null?void 0:t.getWeatherMode)==null?void 0:a.call(t);(n==="clear"||n==="auto")&&((o=t==null?void 0:t.setWeatherMode)==null||o.call(t,"snow"))}}}export{d as createSnowStart};
